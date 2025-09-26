@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ignacio Garcia - Desarrollador</title>
+  <!-- AOS CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" />
+  <style>
+    body {
+      font-family: 'Arial Black', Gadget, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #121212;
+      color: #f1f1f1;
+      background-image: url('https://www.transparenttextures.com/patterns/black-felt.png');
+    }
+
+    header {
+      background: linear-gradient(135deg, #d72638, #3a0ca3);
+      color: #ffffff;
+      padding: 60px 20px;
+      text-align: center;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.6);
+      text-transform: uppercase;
+      letter-spacing: 2px;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 3.5em;
+      font-weight: bold;
+    }
+
+    header p {
+      margin-top: 10px;
+      font-size: 1.5em;
+      font-style: italic;
+      color: #ffe600;
+    }
+
+    section {
+      padding: 40px 20px;
+      margin: 30px auto;
+      max-width: 900px;
+      background-color: #1e1e1e;
+      border-radius: 12px;
+      box-shadow: 0 6px 15px rgba(255, 0, 0, 0.15);
+      border-left: 8px solid #d72638;
+      background-image: url('https://www.transparenttextures.com/patterns/dark-mosaic.png');
+      transition: all 0.3s ease;
+    }
+
+    section:hover {
+      transform: scale(1.02);
+      box-shadow: 0 10px 20px rgba(255, 255, 255, 0.1);
+    }
+
+    section h2 {
+      font-size: 2em;
+      margin-bottom: 15px;
+      color: #ffdd57;
+      text-transform: uppercase;
+    }
+
+    section ul {
+      list-style-type: square;
+      padding-left: 20px;
+    }
+
+    section ul li {
+      font-size: 1.2em;
+      margin: 10px 0;
+      color: #f1f1f1;
+    }
+
+    section p {
+      font-size: 1.2em;
+      color: #e0e0e0;
+    }
+
+    [data-aos] {
+      transition-property: transform, opacity;
+    }
+
+    [data-aos="fade-down"],
+    [data-aos="fade-right"],
+    [data-aos="fade-left"],
+    [data-aos="zoom-in"] {
+      animation-duration: 1.2s;
+    }
+
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 2.5em;
+      }
+
+      header p {
+        font-size: 1.2em;
+      }
+
+      section h2 {
+        font-size: 1.7em;
+      }
+
+      section ul li {
+        font-size: 1.1em;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header data-aos="fade-down">
+    <h1>juan Pablo Gonzalez</h1>
+    <p>Profesor de Gimnasio </p>
+  </header>
+
+  <section data-aos="fade-right">
+    <h2>Profesor</h2>
+    <ul>
+      <li>Buenos planes asegurados</li>
+      <li>soy comprometido con los proyectos que realizo</li>
+      <li>Buena organizacion en equipo</li>
+    </ul>
+  </section>
+
+  <section data-aos="fade-left">
+    <h2>Buena comunicacion con los alumnos y compromiso</h2>
+    <p>Dominio al 100%</p>
+  </section>
+
+  <section data-aos="zoom-in">
+    <h2>Futuro</h2>
+    <p>Tener mi propia cadena de gimnasios</p>
+  </section>
+
+  <!-- AOS JS -->
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    AOS.init();
+  </script>
+</body>
+</html>
